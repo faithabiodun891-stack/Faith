@@ -1,0 +1,45 @@
+table{
+    border: 2px solid black;
+}
+tr{
+    border: 2px solid black;
+    background-color: lightyellow;
+}
+td{
+    border: 2px solid black;
+}
+th{
+    border: 2px solid black;
+    background-color: lightgrey;
+}
+body{
+    background-color: seashell;
+  font-family: "Patrick Hand", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+img{
+    width: 200px;
+    border: 2px dotted black;
+    border-radius: 50px;
+    box-shadow: 5px 5px 15px grey;
+}
+img:hover{
+filter: blur(2px);
+transform: rotate(360deg);
+transition: 2s ease-in-out;
+}
+    button{
+    background-color: lightblue;
+    padding: 5px;
+    margin: 6px;
+    border: 0px;
+} 
+button:hover{
+    background-color: tomato;
+    transition: 5s ease-in-out;
+} 
+
+
+
+

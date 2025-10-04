@@ -1,0 +1,19 @@
+h3 {border: 12px solid;black color: aquamarine;background-color: blueviolet;}
+h4{font-size: 50px ; 
+    color: darkgoldenrod;
+    background-color: darkcyan
+    ;
+
+}
+h5{border: 15px dotted cornsilk; border-radius: 40px;
+    color: darksalmon;
+    background-color: darkslategray;
+}
+h6{border: 20px dashed magenta; border-radius: 40px;
+    color: deeppink;
+    background-color:deepskyblue;
+}
+body{
+    background-color:antiquewhite;
+    color: black;
+}
